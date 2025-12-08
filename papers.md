@@ -1,7 +1,7 @@
 ---
 title: 
 summary: "About this page."
-date: 2024-11-24
+date: 2025-12-08
 layout: default
 ---
 
@@ -70,6 +70,10 @@ China Communications, vol. 18, no. 8, pp. 224-236, 2021. [https://doi.org/10.239
 [1] L. Wan, Z.-H. Wang, S. Zhou, T.C. Yang, and Z. Shi, "Performance Comparison of Doppler Scale Estimation Methods for Underwater Acoustic OFDM," Journal of Electrical and Computer Engineering, vol. 2012, Article ID 703243, 11 pages, 2012. [http://dx.doi.org/10.1155/2012/703243](http://dx.doi.org/10.1155/2012/703243).
 
 ## Conference papers
+[19] J. Xie, L. Wan*, J. Liu and Z. Zhao, "A Robust Receiver Design for Low-Power Underwater Backscatter Communication Systems," 2025 IEEE 15th International Conference on Signal Processing, Communications and Computing (ICSPCC), Hong Kong, Hong Kong, 2025, pp. 1-5. [10.1109/ICSPCC66825.2025.11194464](https://doi.org/10.1109/ICSPCC66825.2025.11194464).
+
+[18] Y. Hu, L. Wan*, Y. Zhao, J. Liu, Y. Chen and E. Cheng "Iterative Doppler Tracking based on Kalman Filter for Underwater Acoustic FH-FSK Communication in High Mobility," 2024 20th International Conference on Mobility, Sensing and Networking (MSN), Harbin, China, 2024, pp. 154-163. [10.1109/MSN63567.2024.00031](https://doi.org/10.1109/MSN63567.2024.00031).
+
 [17] Y. Diao, L. Wan*, Y. Chen and E. Cheng, "Constellation Optimization Based on DDPG for Cayley Differential Unitary Space-Time Code," 2024 IEEE International Conference on Signal Processing, Communications and Computing (ICSPCC), Bali, Indonesia, 2024, pp. 1-5. [10.1109/ICSPCC62635.2024.10770420](https://doi.org/10.1109/ICSPCC62635.2024.10770420).
 
 [16] X. Lin, L. Wan*, Y. Chen and E. Cheng, "Bit-Loading for Non-Coherent MFSK Underwater Acoustic Communication Systems with Uneven Transmission Source Level," 2024 IEEE International Conference on Signal Processing, Communications and Computing (ICSPCC), Bali, Indonesia, 2024, pp. 1-5. [10.1109/ICSPCC62635.2024.10770542](https://doi.org/10.1109/ICSPCC62635.2024.10770542).
