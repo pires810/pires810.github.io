@@ -8,8 +8,6 @@ menu:
       url: "#journal-papers"
     - title: Conference papers
       url: "#conference-papers"
- - page: Research Projects
-   url: /research
  - page: Curriculum Vitae
    url: /cv
    links:
