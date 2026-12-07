@@ -8,10 +8,10 @@ layout: default
 ' * ' corresponding author.
 
 ## Journal papers
-[34] W. Luo, Y. Zhao, Y. Chen and L. Wan\*, "Weighted Fusion-Based Doppler Scale Estimation for Single-Carrier Underwater Acoustic Communications," Journal of Marine Science and Engineering, vol. 14, no. 23, pp. 1-20, Jul. 2026. 
+[34] W. Luo, Y. Zhao, Y. Chen and L. Wan\*, "Weighted Fusion-Based Doppler Scale Estimation for Single-Carrier Underwater Acoustic Communications," Journal of Marine Science and Engineering, vol. 14, no. 23, pp. 1-20, Dec. 2026. 
 [https://doi.org/10.3390/jmse14232308](https://doi.org/10.3390/jmse14232308)
 
-[33] Y. Lei, Y. Liu, G. Liu, L. Wan and K. Yang, "Superimposed-Pilot OTFS Under Fractional Doppler: Modular End-to-End Learning," IEEE Transactions on Wireless Communications, vol. 25, pp. 24422-24438, 2026. [https://doi.org/10.1109/TWC.2026.3736483](https://doi.org/10.1109/TWC.2026.3736483)
+[33] Y. Lei, Y. Liu, G. Liu, L. Wan and K. Yang, "Superimposed-Pilot OTFS Under Fractional Doppler: Modular End-to-End Learning," IEEE Transactions on Wireless Communications, vol. 25, pp. 24422-24438, Sept. 2026. [https://doi.org/10.1109/TWC.2026.3736483](https://doi.org/10.1109/TWC.2026.3736483)
 
 [32] J. Liu, S. Gong, L. Wan, T. Zhang, Z. Zhao, J. Tan, H. Dong, J. Chen, Y. Bi and G. Han, "GKCformer: Transformer-Based Signal Strength Forecasting Model for Underwater Backscatter Communication," IEEE Internet of Things Journal, vol. 12, no. 17, pp. 35577-35588, Sept. 2025. [https://doi.org/10.1109/JIOT.2025.3580581](https://doi.org/10.1109/JIOT.2025.3580581)
 
