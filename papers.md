@@ -8,11 +8,16 @@ layout: default
 ' * ' corresponding author.
 
 ## Journal papers
+[34] W. Luo, Y. Zhao, Y. Chen and L. Wan\*, "Weighted Fusion-Based Doppler Scale Estimation for Single-Carrier Underwater Acoustic Communications," Journal of Marine Science and Engineering, vol. 14, no. 23, pp. 1-20, Jul. 2026. 
+[https://doi.org/10.3390/jmse14232308](https://doi.org/10.3390/jmse14232308)
+
+[33] Y. Lei, Y. Liu, G. Liu, L. Wan and K. Yang, "Superimposed-Pilot OTFS Under Fractional Doppler: Modular End-to-End Learning," IEEE Transactions on Wireless Communications, vol. 25, pp. 24422-24438, 2026. [https://doi.org/10.1109/TWC.2026.3736483](https://doi.org/10.1109/TWC.2026.3736483)
+
 [32] J. Liu, S. Gong, L. Wan, T. Zhang, Z. Zhao, J. Tan, H. Dong, J. Chen, Y. Bi and G. Han, "GKCformer: Transformer-Based Signal Strength Forecasting Model for Underwater Backscatter Communication," IEEE Internet of Things Journal, vol. 12, no. 17, pp. 35577-35588, Sept. 2025. [https://doi.org/10.1109/JIOT.2025.3580581](https://doi.org/10.1109/JIOT.2025.3580581)
 
 [31] J. Zhang, Z. Sha, L. Wan, Y. Su, J. Zhu and F. Qu, "A Fractional Fourier Transform-Based Channel Estimation and Equalization Algorithm for Mud Pulse Telemetry," Journal of Marine Science and Engineering, vol. 13, no. 8, pp. 1-18, Jul. 2025. [https://doi.org/10.3390/jmse13081468](https://doi.org/10.3390/jmse13081468)
 
-[30] L. Wan, S. Xu, Y. Diao, J. Liu*, Y. Chen and E. Cheng, "Impulsive Noise Mitigation for Underwater Acoustic OFDM Systems Based on 1DCNN With Multiattention Mechanism and Transfer Learning," IEEE Internet of Things Journal, vol. 12, no. 8, pp. 9917-9926, April 2025. [https://doi.org/10.1109/JIOT.2024.3509143](https://doi.org/10.1109/JIOT.2024.3509143)
+[30] L. Wan, S. Xu, Y. Diao, J. Liu\*, Y. Chen and E. Cheng, "Impulsive Noise Mitigation for Underwater Acoustic OFDM Systems Based on 1DCNN With Multiattention Mechanism and Transfer Learning," IEEE Internet of Things Journal, vol. 12, no. 8, pp. 9917-9926, April 2025. [https://doi.org/10.1109/JIOT.2024.3509143](https://doi.org/10.1109/JIOT.2024.3509143)
 
 [29] L. Wan, S. Deng, Y. Chen\*, and E. Cheng, "Sparse channel estimation for underwater acoustic OFDM systems with super-nested pilot design," Signal Processing, vol. 227, 2025. [https://doi.org/10.1016/j.sigpro.2024.109709](https://doi.org/10.1016/j.sigpro.2024.109709)
 
